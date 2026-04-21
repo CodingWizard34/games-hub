@@ -1,0 +1,28 @@
+# Backend
+backend/venv/
+backend/venv311/
+backend/__pycache__/
+backend/*.pyc
+backend/gamerecommender.db
+
+# Frontend
+frontend/node_modules/
+frontend/build/
+frontend/.env
+frontend/.eslintcache
+
+# System
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+
+# Project specific
+.antigravity/
+brain/
+scratch/
+implementation_plan.md
+task.md
+walkthrough.md
+future_scope.md
